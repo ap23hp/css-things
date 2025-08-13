@@ -1,0 +1,30 @@
+
+
+.para {
+  font-size: 22px;
+   font-weight: 800;
+}
+ .small-para {
+    font-size: 14px;
+    font-weight: 800;
+  } 
+#confirm-button{
+    background-color: green;
+    color: white;
+    font-weight: bolder;
+}
+
+#cancel-button{
+    background-color: white;
+}
+
+.button{
+    padding: 4px;
+}
+.text{
+    font-size: larger;
+}
+.text.child{
+    font-size: smaller;
+    font-weight: bolder;
+}
